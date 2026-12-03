@@ -94,7 +94,7 @@ Any startup commands for your IceWM session go into the
 
 ### Configuration
 
-When you are runnign IceWM you can switch themes via the
+When you are running IceWM you can switch themes via the
 **Start Menu button** in the bottom left corner.
 Some options can be changed on the fly via the **Preferences Menu**.
 Don't forget to select **Save Modifications**. Most options
@@ -391,7 +391,7 @@ xmms.workspace: 7
 Mozilla.workspace: 9
 ```
 
-This allways starts xmms on workspace 7 and Mozilla on workspace 9, keep in
+This always starts xmms on workspace 7 and Mozilla on workspace 9, keep in
 mind, IceWM starts counting at 0. IceWM will switch to the nominated
 workspace on every start of these programs.
 
@@ -1080,7 +1080,7 @@ then you need to do following things:
 
 
 To configure all of IceWM options go to sections about configuration.
-Generally all you need to customize IceWM globaly, is to edit `/usr/local/share/icewm/preferences` etc.
+Generally all you need to customize IceWM globally, is to edit `/usr/local/share/icewm/preferences` etc.
 
 
 ### Icons on desktop
@@ -1215,7 +1215,7 @@ a different lock command.
 
 
 IceWM is divided in few separated parts. One of them is `icewmbg`.
-This part takes care of bacground setup. Therefore if you want IceWM to
+This part takes care of background setup. Therefore if you want IceWM to
 take care of desktop background you have to start `icewmbg` at
 IceWM startup. The proper way is to start "icewm-session" in your
 X startup instead of just icewm.
